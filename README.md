@@ -13,4 +13,3 @@ Créer ton viseur : personnalise une superposition avec Crosshair Studio.
 Retrouver un point de restauration : lorsque la restauration système est disponible, HZK Opti peut créer un point avant une optimisation, dans la limite d’un par jour.
 Certaines optimisations sont réservées aux offres payantes.
 
-# zeno-releases
